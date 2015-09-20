@@ -6,8 +6,8 @@ With enhanced profiles to optimize the low end power production and a bit of fin
 
 2016 Cabrinha Switchblade Features
  
-*Ultimate performance in the widest range of conditions and variety of riding styles
-*Smooth power delivery
++Ultimate performance in the widest range of conditions and variety of riding styles
++Smooth power delivery
 *Predictable handling
 *Great upwind performance
 *Ridiculously high hang times
