@@ -17,4 +17,4 @@ With enhanced profiles to optimize the low end power production and a bit of fin
 + Featherweight control ensures less work for a nimble,light in the hand effect
 + Amazing relaunch
 
-For more information about Cabrinha Kiteboarding, please visit: http://www.kite-line.com/ 
+For more information about Cabrinha Kiteboarding, please visit: http://www.kite-line.com/brands/cabrinha_kiteboarding_gear
